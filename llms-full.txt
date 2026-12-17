@@ -66,7 +66,7 @@ Custody states, not failures
 
 G-Pool · Kidneys
 
-### Guarantee Pool
+### Global Strategic Reserve
 
 The Zone's safety reserve. Collects Premiums. Releases funds only in emergencies — requiring human authorisation from at least 3 departments.
 
@@ -2946,6 +2946,7 @@ Audit
 Deployment
 Principles
 Books
+For AI readers
 📬 theplanetthootb@gmail.com
 GitHub: ChinSookLing
 
@@ -6919,6 +6920,7 @@ ONE 方程
 部署
 核心原则
 书系
+For AI readers
 📬 theplanetthootb@gmail.com
 GitHub: ChinSookLing
 

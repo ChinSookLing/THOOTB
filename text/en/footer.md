@@ -20,6 +20,7 @@ Audit
 Deployment
 Principles
 Books
+For AI readers
 📬 theplanetthootb@gmail.com
 GitHub: ChinSookLing
 

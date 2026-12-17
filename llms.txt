@@ -9,6 +9,7 @@ The files below are plain-text copies of this site. Chinese is UTF-8. Simplified
 ## Pages
 
 - [/](https://chinsookling.github.io/THOOTB/): Home page (index.html).
+- [/ai.html](https://chinsookling.github.io/THOOTB/ai.html): Plain HTML page for AI readers: the same summary, key facts, and link lists as llms.txt.
 - [/simulator.html](https://chinsookling.github.io/THOOTB/simulator.html): Live simulator page.
 - [/accounting.html](https://chinsookling.github.io/THOOTB/accounting.html): Zone accounting page.
 - [/books/Book_2.md](https://chinsookling.github.io/THOOTB/books/Book_2.md): Book 2 source markdown (long; split copies are under text/books/).
