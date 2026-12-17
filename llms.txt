@@ -1,0 +1,146 @@
+# THOOTB
+
+> THOOTB (THink Out Of The Box) is an open civilization continuity framework by Chin Sook Ling (Tuzi). It explores how circulation, contribution, and resource memory can replace accumulation-driven scarcity. It is mathematically modelled and computationally tested in simulation. THOOTB has not yet been proven to work. License: CC BY 4.0.
+
+Four pools work together. D-Pool (Daily Distribution) gives every citizen TH 1,000 at 00:00; the unspent balance returns at 23:59, so personal accumulation is architecturally impossible. R-Pool tracks material resources. FG-Pool is the foreign gateway. G-Pool is the global strategic reserve. The published page says the system self-repairs when CHI ≥ 0.70 and Production ≥ 40%. Three departments are separate: TRD (record only), TAD (analysis only), TIAD (recommend only). The ONE Equation is S = min(Stock Margin, FX Margin) ≥ 0. In all 3,520 simulated runs, S ≥ 0 matched Zone survival without exception — a simulation result, not a proof.
+
+The files below are plain-text copies of this site. Chinese is UTF-8. Simplified and Traditional characters are left as they are published. Wording is the site's own wording.
+
+## Pages
+
+- [/](https://chinsookling.github.io/THOOTB/): Home page (index.html).
+- [/simulator.html](https://chinsookling.github.io/THOOTB/simulator.html): Live simulator page.
+- [/accounting.html](https://chinsookling.github.io/THOOTB/accounting.html): Zone accounting page.
+- [/books/Book_2.md](https://chinsookling.github.io/THOOTB/books/Book_2.md): Book 2 source markdown (long; split copies are under text/books/).
+- [/books/Book_3.md](https://chinsookling.github.io/THOOTB/books/Book_3.md): Book 3 source markdown (long; split copies are under text/books/).
+- [/books/Book_4.md](https://chinsookling.github.io/THOOTB/books/Book_4.md): Book 4 source markdown (long; split copies are under text/books/).
+- [/books/Book_5.md](https://chinsookling.github.io/THOOTB/books/Book_5.md): Book 5 source markdown.
+- [/books/Book_6.md](https://chinsookling.github.io/THOOTB/books/Book_6.md): Book 6 source markdown.
+- [/books/Book_7.md](https://chinsookling.github.io/THOOTB/books/Book_7.md): Book 7 source markdown.
+- [/books/Book_8.md](https://chinsookling.github.io/THOOTB/books/Book_8.md): Book 8 source markdown (long; split copies are under text/books/).
+- [/books/Book_9.md](https://chinsookling.github.io/THOOTB/books/Book_9.md): Book 9 source markdown (long; split copies are under text/books/).
+- [/books/Book_10.md](https://chinsookling.github.io/THOOTB/books/Book_10.md): Book 10 source markdown.
+- [/books/Book_11.md](https://chinsookling.github.io/THOOTB/books/Book_11.md): Book 11 source markdown (long; split copies are under text/books/).
+- [/books/Book_12.md](https://chinsookling.github.io/THOOTB/books/Book_12.md): Book 12 source markdown.
+- [/docs/book-map.md](https://chinsookling.github.io/THOOTB/docs/book-map.md): Map of the book series.
+- [/docs/four-pools.md](https://chinsookling.github.io/THOOTB/docs/four-pools.md): Four-pool notes.
+- [/docs/one-equation.md](https://chinsookling.github.io/THOOTB/docs/one-equation.md): ONE Equation notes.
+- [/docs/terminology.md](https://chinsookling.github.io/THOOTB/docs/terminology.md): Terminology notes.
+- [/README.md](https://chinsookling.github.io/THOOTB/README.md): Repository overview.
+- [/llms-full.txt](https://chinsookling.github.io/THOOTB/llms-full.txt): All plain-text extracts concatenated: English page, Chinese page, then books and docs.
+
+## English page text
+
+- [text/en/accounting.md](https://chinsookling.github.io/THOOTB/text/en/accounting.md): Book 10 · THOOTB Zone Accounting System v1.1
+- [text/en/ai-audit.md](https://chinsookling.github.io/THOOTB/text/en/ai-audit.md): Methodology
+- [text/en/audit.md](https://chinsookling.github.io/THOOTB/text/en/audit.md): Book 11 · Audit and Power
+- [text/en/books.md](https://chinsookling.github.io/THOOTB/text/en/books.md): THOOTB Book Archive · 2019 — Ongoing
+- [text/en/chi.md](https://chinsookling.github.io/THOOTB/text/en/chi.md): Core Indicator
+- [text/en/conversation-exchange-1.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-1.md): Exchange 1 — The Security Paradox
+- [text/en/conversation-exchange-2.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-2.md): Exchange 2 — Before the First Brick COMPLETEDQUESTIONS CARRIED FORWARD
+- [text/en/conversation-exchange-3.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-3.md): Exchange 3 — The First Person Could Be Anyone
+- [text/en/conversation-exchange-4.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-4.md): Exchange 4 — The First Generation Must Enter Without Faith
+- [text/en/conversation-exchange-5.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-5.md): Exchange 5 — The Choice Returned Each Day
+- [text/en/conversation-exchange-6.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-6.md): Exchange 6 — A Civilisation May Begin at a Table
+- [text/en/conversation-intro.md](https://chinsookling.github.io/THOOTB/text/en/conversation-intro.md): The Conversation / 对话录
+- [text/en/conversation-prologue.md](https://chinsookling.github.io/THOOTB/text/en/conversation-prologue.md): Prologue — An Empty Chair Outside the Orchestra
+- [text/en/dashboard.md](https://chinsookling.github.io/THOOTB/text/en/dashboard.md): Book 4 · Civilization Health
+- [text/en/decision-makers.md](https://chinsookling.github.io/THOOTB/text/en/decision-makers.md): For Decision Makers
+- [text/en/deployment.md](https://chinsookling.github.io/THOOTB/text/en/deployment.md): Book 12 · From Concept to Deployment
+- [text/en/equation.md](https://chinsookling.github.io/THOOTB/text/en/equation.md): The ONE Equation · Discovered 2026-01-01
+- [text/en/expansion.md](https://chinsookling.github.io/THOOTB/text/en/expansion.md): Book 6 · Multi-Region & Interplanetary
+- [text/en/footer.md](https://chinsookling.github.io/THOOTB/text/en/footer.md): THOOTB
+- [text/en/four-pools.md](https://chinsookling.github.io/THOOTB/text/en/four-pools.md): Architecture
+- [text/en/governance.md](https://chinsookling.github.io/THOOTB/text/en/governance.md): Book 5 · Civilizational Governance
+- [text/en/hero.md](https://chinsookling.github.io/THOOTB/text/en/hero.md): Open Source · CC BY 4.0 · Since 2019
+- [text/en/open-source.md](https://chinsookling.github.io/THOOTB/text/en/open-source.md): Open Source
+- [text/en/pacing-bridge.md](https://chinsookling.github.io/THOOTB/text/en/pacing-bridge.md): Before THOOTB becomes a system,
+- [text/en/pacing-gov.md](https://chinsookling.github.io/THOOTB/text/en/pacing-gov.md): A system without brakes
+- [text/en/pacing-quote.md](https://chinsookling.github.io/THOOTB/text/en/pacing-quote.md): A civilization is not sustained by perfect answers.
+- [text/en/pilot.md](https://chinsookling.github.io/THOOTB/text/en/pilot.md): Book 8 · Pilot Testing Protocol v3.1
+- [text/en/policy.md](https://chinsookling.github.io/THOOTB/text/en/policy.md): Minimum Intervention Pathways
+- [text/en/principles.md](https://chinsookling.github.io/THOOTB/text/en/principles.md): Core Framework
+- [text/en/questions.md](https://chinsookling.github.io/THOOTB/text/en/questions.md): Research Framework
+- [text/en/simulator.md](https://chinsookling.github.io/THOOTB/text/en/simulator.md): Book 9 · Live Simulator & ONE Equation v1.1
+- [text/en/symphony.md](https://chinsookling.github.io/THOOTB/text/en/symphony.md): Book 7 · The Symphony's Recording
+- [text/en/the-question.md](https://chinsookling.github.io/THOOTB/text/en/the-question.md): What happens when productivity grows,
+- [text/en/validation.md](https://chinsookling.github.io/THOOTB/text/en/validation.md): Book 3 · What We Tested
+- [text/en/what.md](https://chinsookling.github.io/THOOTB/text/en/what.md): What is THOOTB
+- [text/en/why.md](https://chinsookling.github.io/THOOTB/text/en/why.md): Why It Matters
+
+## Chinese page text
+
+- [text/zh/accounting.md](https://chinsookling.github.io/THOOTB/text/zh/accounting.md): Book 10 · THOOTB 区域会计系统 v1.1
+- [text/zh/ai-audit.md](https://chinsookling.github.io/THOOTB/text/zh/ai-audit.md): 方法论
+- [text/zh/audit.md](https://chinsookling.github.io/THOOTB/text/zh/audit.md): Book 11 · 审计与权力
+- [text/zh/books.md](https://chinsookling.github.io/THOOTB/text/zh/books.md): THOOTB Book Archive · 2019 — Ongoing
+- [text/zh/chi.md](https://chinsookling.github.io/THOOTB/text/zh/chi.md): 核心指标
+- [text/zh/conversation-exchange-1.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-1.md): Exchange 1 — The Security Paradox
+- [text/zh/conversation-exchange-2.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-2.md): Exchange 2 — Before the First Brick COMPLETEDQUESTIONS CARRIED FORWARD
+- [text/zh/conversation-exchange-3.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-3.md): Exchange 3 — The First Person Could Be Anyone
+- [text/zh/conversation-exchange-4.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-4.md): Exchange 4 — The First Generation Must Enter Without Faith
+- [text/zh/conversation-exchange-5.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-5.md): Exchange 5 — The Choice Returned Each Day
+- [text/zh/conversation-exchange-6.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-6.md): Exchange 6 — A Civilisation May Begin at a Table
+- [text/zh/conversation-intro.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-intro.md): The Conversation / 对话录
+- [text/zh/conversation-prologue.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-prologue.md): Prologue — An Empty Chair Outside the Orchestra
+- [text/zh/dashboard.md](https://chinsookling.github.io/THOOTB/text/zh/dashboard.md): Book 4 · 文明健康
+- [text/zh/decision-makers.md](https://chinsookling.github.io/THOOTB/text/zh/decision-makers.md): 致决策者
+- [text/zh/deployment.md](https://chinsookling.github.io/THOOTB/text/zh/deployment.md): Book 12 · 从概念到部署
+- [text/zh/equation.md](https://chinsookling.github.io/THOOTB/text/zh/equation.md): ONE 方程 · 发现于 2026-01-01
+- [text/zh/expansion.md](https://chinsookling.github.io/THOOTB/text/zh/expansion.md): Book 6 · 多区域与星际
+- [text/zh/footer.md](https://chinsookling.github.io/THOOTB/text/zh/footer.md): THOOTB
+- [text/zh/four-pools.md](https://chinsookling.github.io/THOOTB/text/zh/four-pools.md): 架构
+- [text/zh/governance.md](https://chinsookling.github.io/THOOTB/text/zh/governance.md): Book 5 · 文明治理
+- [text/zh/hero.md](https://chinsookling.github.io/THOOTB/text/zh/hero.md): 开源 · CC BY 4.0 · 始于 2019
+- [text/zh/open-source.md](https://chinsookling.github.io/THOOTB/text/zh/open-source.md): Open Source
+- [text/zh/pacing-bridge.md](https://chinsookling.github.io/THOOTB/text/zh/pacing-bridge.md): 在 THOOTB 成为一个系统之前，
+- [text/zh/pacing-gov.md](https://chinsookling.github.io/THOOTB/text/zh/pacing-gov.md): 没有刹车的系统，
+- [text/zh/pacing-quote.md](https://chinsookling.github.io/THOOTB/text/zh/pacing-quote.md): 文明的延续，不依赖完美的答案。
+- [text/zh/pilot.md](https://chinsookling.github.io/THOOTB/text/zh/pilot.md): Book 8 · 试点测试协议 v3.1
+- [text/zh/policy.md](https://chinsookling.github.io/THOOTB/text/zh/policy.md): 从验证到实践
+- [text/zh/principles.md](https://chinsookling.github.io/THOOTB/text/zh/principles.md): 核心原则
+- [text/zh/questions.md](https://chinsookling.github.io/THOOTB/text/zh/questions.md): 研究框架
+- [text/zh/simulator.md](https://chinsookling.github.io/THOOTB/text/zh/simulator.md): Book 9 · 实时模拟器 & ONE 方程 v1.1
+- [text/zh/symphony.md](https://chinsookling.github.io/THOOTB/text/zh/symphony.md): Book 7 · 交响曲的记录
+- [text/zh/the-question.md](https://chinsookling.github.io/THOOTB/text/zh/the-question.md): 当生产力增长，
+- [text/zh/validation.md](https://chinsookling.github.io/THOOTB/text/zh/validation.md): Book 3 · 我们测试了什么
+- [text/zh/what.md](https://chinsookling.github.io/THOOTB/text/zh/what.md): THOOTB 是什么
+- [text/zh/why.md](https://chinsookling.github.io/THOOTB/text/zh/why.md): 为什么重要
+
+## Books, docs, simulator, and accounting (plain text)
+
+- [text/accounting.md](https://chinsookling.github.io/THOOTB/text/accounting.md): THOOTB Zone Accounting System
+- [text/docs/book-map.md](https://chinsookling.github.io/THOOTB/text/docs/book-map.md): THOOTB Book Map
+- [text/docs/four-pools.md](https://chinsookling.github.io/THOOTB/text/docs/four-pools.md): The Four Pools
+- [text/docs/one-equation.md](https://chinsookling.github.io/THOOTB/text/docs/one-equation.md): The ONE Equation
+- [text/docs/terminology.md](https://chinsookling.github.io/THOOTB/text/docs/terminology.md): THOOTB 四池术语冻结决议
+- [text/simulator.md](https://chinsookling.github.io/THOOTB/text/simulator.md): THOOTB Live Simulator
+- [text/books/book_10-part-01.md](https://chinsookling.github.io/THOOTB/text/books/book_10-part-01.md): Source part: 1 of 2
+- [text/books/book_10-part-02.md](https://chinsookling.github.io/THOOTB/text/books/book_10-part-02.md): Source part: 2 of 2
+- [text/books/book_11-part-01.md](https://chinsookling.github.io/THOOTB/text/books/book_11-part-01.md): Source part: 1 of 5
+- [text/books/book_11-part-02.md](https://chinsookling.github.io/THOOTB/text/books/book_11-part-02.md): Source part: 2 of 5
+- [text/books/book_11-part-03.md](https://chinsookling.github.io/THOOTB/text/books/book_11-part-03.md): Source part: 3 of 5
+- [text/books/book_11-part-04.md](https://chinsookling.github.io/THOOTB/text/books/book_11-part-04.md): Source part: 4 of 5
+- [text/books/book_11-part-05.md](https://chinsookling.github.io/THOOTB/text/books/book_11-part-05.md): Source part: 5 of 5
+- [text/books/book_12-part-01.md](https://chinsookling.github.io/THOOTB/text/books/book_12-part-01.md): Source part: 1 of 2
+- [text/books/book_12-part-02.md](https://chinsookling.github.io/THOOTB/text/books/book_12-part-02.md): Source part: 2 of 2
+- [text/books/book_2-part-01.md](https://chinsookling.github.io/THOOTB/text/books/book_2-part-01.md): Source part: 1 of 4
+- [text/books/book_2-part-02.md](https://chinsookling.github.io/THOOTB/text/books/book_2-part-02.md): Source part: 2 of 4
+- [text/books/book_2-part-03.md](https://chinsookling.github.io/THOOTB/text/books/book_2-part-03.md): Source part: 3 of 4
+- [text/books/book_2-part-04.md](https://chinsookling.github.io/THOOTB/text/books/book_2-part-04.md): Source part: 4 of 4
+- [text/books/book_3-part-01.md](https://chinsookling.github.io/THOOTB/text/books/book_3-part-01.md): Source part: 1 of 3
+- [text/books/book_3-part-02.md](https://chinsookling.github.io/THOOTB/text/books/book_3-part-02.md): Source part: 2 of 3
+- [text/books/book_3-part-03.md](https://chinsookling.github.io/THOOTB/text/books/book_3-part-03.md): Source part: 3 of 3
+- [text/books/book_4-part-01.md](https://chinsookling.github.io/THOOTB/text/books/book_4-part-01.md): Source part: 1 of 3
+- [text/books/book_4-part-02.md](https://chinsookling.github.io/THOOTB/text/books/book_4-part-02.md): Source part: 2 of 3
+- [text/books/book_4-part-03.md](https://chinsookling.github.io/THOOTB/text/books/book_4-part-03.md): Source part: 3 of 3
+- [text/books/book_5-part-01.md](https://chinsookling.github.io/THOOTB/text/books/book_5-part-01.md): Source part: 1 of 2
+- [text/books/book_5-part-02.md](https://chinsookling.github.io/THOOTB/text/books/book_5-part-02.md): Source part: 2 of 2
+- [text/books/book_6.md](https://chinsookling.github.io/THOOTB/text/books/book_6.md): **THOOTB Book 6:**
+- [text/books/book_7-part-01.md](https://chinsookling.github.io/THOOTB/text/books/book_7-part-01.md): Source part: 1 of 3
+- [text/books/book_7-part-02.md](https://chinsookling.github.io/THOOTB/text/books/book_7-part-02.md): Source part: 2 of 3
+- [text/books/book_7-part-03.md](https://chinsookling.github.io/THOOTB/text/books/book_7-part-03.md): Source part: 3 of 3
+- [text/books/book_8-part-01.md](https://chinsookling.github.io/THOOTB/text/books/book_8-part-01.md): Source part: 1 of 2
+- [text/books/book_8-part-02.md](https://chinsookling.github.io/THOOTB/text/books/book_8-part-02.md): Source part: 2 of 2
+- [text/books/book_9-part-01.md](https://chinsookling.github.io/THOOTB/text/books/book_9-part-01.md): Source part: 1 of 2
+- [text/books/book_9-part-02.md](https://chinsookling.github.io/THOOTB/text/books/book_9-part-02.md): Source part: 2 of 2
