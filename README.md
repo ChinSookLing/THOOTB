@@ -48,7 +48,7 @@ FX Margin   = Es + Eg − I
 ```
 
 A civilization can sustain itself when both margins stay non-negative.  
-Six AIs independently converged on the same equation. 3,520 simulations confirmed 100% accuracy.
+Six AIs independently converged on the same equation. In all 3,520 simulated runs, S ≥ 0 matched Zone survival without exception — a simulation result, not a proof.
 
 → See [`docs/one-equation.md`](docs/one-equation.md) for full derivation.
 

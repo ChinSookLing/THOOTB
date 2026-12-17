@@ -91,7 +91,7 @@ Each book cross-references the others. 17 IR from Book 8 → applied in Book 10.
 ## What Books 8–12 Proved
 
 1. A 50-person zone is the minimum viable civilisation (Book 8)
-2. The ONE Equation predicts survival with 100% accuracy (Book 9)
+2. In all 3,520 simulated runs, S ≥ 0 matched Zone survival — a simulation result, not a proof (Book 9)
 3. Recycling ≥ 70% reduces collapse rate from 68% to 4% (Book 9)
 4. Price changes are the most powerful audit mechanism (Book 10)
 5. Power decay is measurable: `C(t) = C₀ × e^(λt)` (Book 11)
