@@ -641,6 +641,7 @@ def build_llms(files):
     lines.append("")
     pages = [
         ("/", "Home page (index.html)."),
+        ("/ai.html", "Plain HTML page for AI readers: the same summary, key facts, and link lists as llms.txt."),
         ("/simulator.html", "Live simulator page."),
         ("/accounting.html", "Zone accounting page."),
         ("/books/Book_2.md", "Book 2 source markdown (long; split copies are under text/books/)."),
@@ -681,6 +682,88 @@ def build_llms(files):
     write(ROOT / "llms.txt", text)
 
 
+def esc(text):
+    """Escape markup only. Leave apostrophes and Chinese as real characters."""
+    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def write_ai_page():
+    """Plain HTML mirror of llms.txt, plus the key facts in the page body."""
+    text = (ROOT / "llms.txt").read_text(encoding="utf-8")
+    blocks = re.split(r"\n(?=## )", text)
+    intro = blocks[0].strip()
+    lines = intro.splitlines()
+    title = lines[0].lstrip("# ").strip()
+    quote = []
+    rest = []
+    for line in lines[1:]:
+        if line.startswith(">"):
+            quote.append(line.lstrip("> ").strip())
+        elif line.strip():
+            rest.append(line.strip())
+    parts = []
+    parts.append("<!DOCTYPE html>")
+    parts.append('<html lang="en">')
+    parts.append("<head>")
+    parts.append('<meta charset="UTF-8">')
+    parts.append('<meta name="viewport" content="width=device-width, initial-scale=1">')
+    parts.append("<title>THOOTB for AI readers</title>")
+    parts.append("<style>")
+    parts.append("body{margin:0;background:#fff;color:#0f172a;font-family:system-ui,sans-serif;line-height:1.55}")
+    parts.append("main{max-width:42rem;margin:0 auto;padding:1.25rem 1rem 3rem}")
+    parts.append("h1{font-size:1.7rem;line-height:1.2;margin:0 0 .75rem}")
+    parts.append("h2{font-size:1.15rem;margin:1.75rem 0 .5rem}")
+    parts.append("a{color:#075985}")
+    parts.append(".summary{border-left:3px solid #94a3b8;margin:0 0 1rem;padding:.1rem 0 .1rem .8rem;color:#334155}")
+    parts.append("ul{padding-left:1.15rem}li{margin:.35rem 0}")
+    parts.append("</style>")
+    parts.append("</head>")
+    parts.append("<body>")
+    parts.append("<main>")
+    parts.append(f"<h1>{esc(title)}</h1>")
+    if quote:
+        parts.append(f"<p class=\"summary\">{esc(' '.join(quote))}</p>")
+    for para in rest:
+        parts.append(f"<p>{esc(para)}</p>")
+    parts.append("<h2>Key facts</h2>")
+    parts.append("<p>These facts are copied from the published site. A reader that does not follow links still has them here.</p>")
+    parts.append("<ul>")
+    facts = [
+        "Author: Chin Sook Ling (Tuzi). License: CC BY 4.0. THOOTB has not yet been proven to work. It is mathematically modelled and computationally tested in simulation.",
+        "D-Pool, Daily Distribution Pool (每日流通池): every citizen receives TH 1,000 at 00:00. Unspent balance returns at 23:59. Accumulation is architecturally impossible.",
+        "R-Pool, Resource Tracking Pool (物資記錄池): tracks material resources.",
+        "FG-Pool, Foreign Gateway Pool (金融氣密艙): the foreign gateway between the internal economy and outside currency.",
+        "G-Pool, Global Strategic Reserve (戰略儲備池): the global strategic reserve.",
+        "The published page says the system self-repairs when CHI ≥ 0.70 and Production ≥ 40%.",
+        "Three departments stay separate: TRD (record only), TAD (analysis only), TIAD (recommend only).",
+        "ONE Equation: S = min(Stock Margin, FX Margin) ≥ 0. In all 3,520 simulated runs, S ≥ 0 matched Zone survival without exception — a simulation result, not a proof.",
+        "D&R — Demolish and Recycle · 拆除与回收. This expansion appears in Night Balcony Talks with Kimi, Exchange 2, Chapter 6, The First Buildable Brick, in the GPT quote.",
+    ]
+    for fact in facts:
+        parts.append(f"<li>{esc(fact)}</li>")
+    parts.append("</ul>")
+    for block in blocks[1:]:
+        section_lines = block.strip().splitlines()
+        if not section_lines:
+            continue
+        heading = section_lines[0].lstrip("# ").strip()
+        parts.append(f"<h2>{esc(heading)}</h2>")
+        parts.append("<ul>")
+        for line in section_lines[1:]:
+            m = re.match(r"- \[(.+?)\]\((.+?)\): (.*)", line.strip())
+            if not m:
+                continue
+            label, url, desc = m.groups()
+            parts.append(
+                f"<li><a href=\"{esc(url)}\">{esc(label)}</a>: {esc(desc)}</li>"
+            )
+        parts.append("</ul>")
+    parts.append("</main>")
+    parts.append("</body>")
+    parts.append("</html>")
+    write(ROOT / "ai.html", "\n".join(parts) + "\n")
+
+
 def build_full(files):
     chunks = ["# THOOTB full plain text\n", "English page text, then Chinese page text, then books and docs.\n"]
     order = (
@@ -713,6 +796,7 @@ def main():
     emit_markdown_sources(files)
     files = sorted(set(files))
     build_llms(files)
+    write_ai_page()
     build_full(files)
     print(f"wrote {len(files)} text files, llms.txt, llms-full.txt")
     for rel in files:
