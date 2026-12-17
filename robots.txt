@@ -1,4 +1,9 @@
+# Plain-text copies for simple crawlers and language models.
+# https://chinsookling.github.io/THOOTB/llms.txt
 User-agent: *
 Allow: /
+Allow: /THOOTB/llms.txt
+Allow: /THOOTB/llms-full.txt
+Allow: /THOOTB/text/
 
 Sitemap: https://chinsookling.github.io/THOOTB/sitemap.xml
