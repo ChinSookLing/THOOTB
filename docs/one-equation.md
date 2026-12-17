@@ -1,7 +1,7 @@
 # The ONE Equation
 
 **Discovered:** 2026-01-01, Senai Airport Starbucks, Johor, Malaysia
-**Validated:** 3,520 simulations · 100% accuracy
+**Simulation-tested:** in all 3,520 simulated runs, S ≥ 0 matched Zone survival — a simulation result, not a proof
 **Authority:** Book 9 — Live Simulator & ONE Equation v1.2
 
 ---
@@ -76,7 +76,7 @@ They do not conflict. ONE Equation is the operational layer; Balance Equation is
 ## Key Simulation Findings (Book 9)
 
 - **3,520 simulations** run across Phase 1–4 scenarios
-- ONE Equation: **100% accurate** in predicting survival/collapse
+- ONE Equation: **matched all 3,520 simulated runs** — a simulation result, not a proof
 - **Recycling ≥ 70%** → collapse rate drops from 68% to 4%
 - **Phase 1 collapse rate:** 68% (export pressure high)
 - **Phase 4 collapse rate:** 7% (mature zone, diverse income)

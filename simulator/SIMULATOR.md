@@ -90,7 +90,7 @@ The simulator shows all three audit departments in real time:
 - **Phase 1 collapse rate**: 68% — exit as fast as possible
 - **Phase 4 collapse rate**: 7% — system matures significantly
 - **Recycling ≥ 70%**: collapse rate drops to 4%
-- **ONE Equation accuracy**: 100% across 3,520 simulation runs
+- **ONE Equation**: matched Zone survival in all 3,520 simulated runs — a simulation result, not a proof
 - **Six-AI consensus**: all six AIs independently converged on S = min(Stock Margin, FX Margin) ≥ 0
 
 ---

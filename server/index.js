@@ -9,7 +9,7 @@ const DEEPSEEK_KEY = process.env.THOOTB_DEEPSEEK_KEY;
 
 // THOOTB website content as context
 const THOOTB_CONTEXT = `
-THOOTB (THink Out Of The Box) is an open-source, computationally-validated civilization continuity framework created by Chin Sook Ling (Tuzi), a 54-year-old Malaysian woman who has been developing it since 2019.
+THOOTB (THink Out Of The Box) is an open-source, simulation-tested civilization continuity framework created by Chin Sook Ling (Tuzi), a 54-year-old Malaysian woman who has been developing it since 2019.
 
 CORE CONCEPT:
 When AI replaces jobs, what replaces purchasing power? THOOTB answers this through a Four-Pool architecture.
@@ -24,7 +24,7 @@ THE ONE EQUATION (discovered 1 Jan 2026, Senai Airport Starbucks):
 S = min(Stock Margin, FX Margin) ≥ 0
 Stock Margin = I + P + R - (C + Eg)
 FX Margin = Es + Eg - I
-100% accuracy across 3,520 simulations.
+In all 3,520 simulated runs, S ≥ 0 matched Zone survival without exception — a simulation result, not a proof.
 
 CHI (Circularity Harmony Index):
 CHI = recycled / (recycled + landfilled + incinerated)
@@ -85,7 +85,7 @@ CREATOR:
 Chin Sook Ling (Tuzi) - conducted 306-day, 28-country research journey (2023-2024), 42,049 km in a Toyota HiAce. Originally from Malaysia. Accounting background.
 
 HONEST LIMITS:
-THOOTB has not yet been proven to work in the real world. It is computationally validated, not field-tested. The simulator validates mathematics, not humanity.
+THOOTB has not yet been proven to work in the real world. It is simulation-tested, not field-tested. The simulator validates mathematics, not humanity.
 
 WEBSITE: https://chinsookling.github.io/THOOTB/
 GITHUB: https://github.com/ChinSookLing/THOOTB
