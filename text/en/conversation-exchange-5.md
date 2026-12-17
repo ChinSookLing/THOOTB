@@ -1,8 +1,4 @@
-Source: index.html#conversation Exchange 5 — The Choice Returned Each Day
-第五次交换 · 每一天，选择重新被交还
-
-COMPLETED
-QUESTIONS CARRIED FORWARD [en]
+Source: index.html#conversation Exchange 5 — The Choice Returned Each Day 第五次交换 · 每一天，选择重新被交还 COMPLETED QUESTIONS CARRIED FORWARD [en]
 
 ### Exchange 5 — The Choice Returned Each Day
 第五次交换 · 每一天，选择重新被交还

@@ -36,14 +36,14 @@ The files below are plain-text copies of this site. Chinese is UTF-8. Simplified
 - [text/en/audit.md](https://chinsookling.github.io/THOOTB/text/en/audit.md): Book 11 · Audit and Power
 - [text/en/books.md](https://chinsookling.github.io/THOOTB/text/en/books.md): THOOTB Book Archive · 2019 — Ongoing
 - [text/en/chi.md](https://chinsookling.github.io/THOOTB/text/en/chi.md): Core Indicator
-- [text/en/conversation-exchange-1.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-1.md): COMPLETED [en]
+- [text/en/conversation-exchange-1.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-1.md): Exchange 1 — The Security Paradox
 - [text/en/conversation-exchange-2.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-2.md): Exchange 2 — Before the First Brick COMPLETEDQUESTIONS CARRIED FORWARD
-- [text/en/conversation-exchange-3.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-3.md): 第三次交换 · 那第一个人，可能是任何人
-- [text/en/conversation-exchange-4.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-4.md): 第四次交换 · 第一代人，不能靠信仰走进去
-- [text/en/conversation-exchange-5.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-5.md): 第五次交换 · 每一天，选择重新被交还
-- [text/en/conversation-exchange-6.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-6.md): 第六次交换 · 文明可能从一张桌子开始
+- [text/en/conversation-exchange-3.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-3.md): Exchange 3 — The First Person Could Be Anyone
+- [text/en/conversation-exchange-4.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-4.md): Exchange 4 — The First Generation Must Enter Without Faith
+- [text/en/conversation-exchange-5.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-5.md): Exchange 5 — The Choice Returned Each Day
+- [text/en/conversation-exchange-6.md](https://chinsookling.github.io/THOOTB/text/en/conversation-exchange-6.md): Exchange 6 — A Civilisation May Begin at a Table
 - [text/en/conversation-intro.md](https://chinsookling.github.io/THOOTB/text/en/conversation-intro.md): The Conversation / 对话录
-- [text/en/conversation-prologue.md](https://chinsookling.github.io/THOOTB/text/en/conversation-prologue.md): 序章 · 交响乐团之外的一张空椅子 [en]
+- [text/en/conversation-prologue.md](https://chinsookling.github.io/THOOTB/text/en/conversation-prologue.md): Prologue — An Empty Chair Outside the Orchestra
 - [text/en/dashboard.md](https://chinsookling.github.io/THOOTB/text/en/dashboard.md): Book 4 · Civilization Health
 - [text/en/decision-makers.md](https://chinsookling.github.io/THOOTB/text/en/decision-makers.md): For Decision Makers
 - [text/en/deployment.md](https://chinsookling.github.io/THOOTB/text/en/deployment.md): Book 12 · From Concept to Deployment
@@ -75,14 +75,14 @@ The files below are plain-text copies of this site. Chinese is UTF-8. Simplified
 - [text/zh/audit.md](https://chinsookling.github.io/THOOTB/text/zh/audit.md): Book 11 · 审计与权力
 - [text/zh/books.md](https://chinsookling.github.io/THOOTB/text/zh/books.md): THOOTB Book Archive · 2019 — Ongoing
 - [text/zh/chi.md](https://chinsookling.github.io/THOOTB/text/zh/chi.md): 核心指标
-- [text/zh/conversation-exchange-1.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-1.md): COMPLETED [zh]
+- [text/zh/conversation-exchange-1.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-1.md): Exchange 1 — The Security Paradox
 - [text/zh/conversation-exchange-2.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-2.md): Exchange 2 — Before the First Brick COMPLETEDQUESTIONS CARRIED FORWARD
-- [text/zh/conversation-exchange-3.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-3.md): 第三次交换 · 那第一个人，可能是任何人
-- [text/zh/conversation-exchange-4.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-4.md): 第四次交换 · 第一代人，不能靠信仰走进去
-- [text/zh/conversation-exchange-5.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-5.md): 第五次交换 · 每一天，选择重新被交还
-- [text/zh/conversation-exchange-6.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-6.md): 第六次交换 · 文明可能从一张桌子开始
+- [text/zh/conversation-exchange-3.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-3.md): Exchange 3 — The First Person Could Be Anyone
+- [text/zh/conversation-exchange-4.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-4.md): Exchange 4 — The First Generation Must Enter Without Faith
+- [text/zh/conversation-exchange-5.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-5.md): Exchange 5 — The Choice Returned Each Day
+- [text/zh/conversation-exchange-6.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-exchange-6.md): Exchange 6 — A Civilisation May Begin at a Table
 - [text/zh/conversation-intro.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-intro.md): The Conversation / 对话录
-- [text/zh/conversation-prologue.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-prologue.md): 序章 · 交响乐团之外的一张空椅子 [zh]
+- [text/zh/conversation-prologue.md](https://chinsookling.github.io/THOOTB/text/zh/conversation-prologue.md): Prologue — An Empty Chair Outside the Orchestra
 - [text/zh/dashboard.md](https://chinsookling.github.io/THOOTB/text/zh/dashboard.md): Book 4 · 文明健康
 - [text/zh/decision-makers.md](https://chinsookling.github.io/THOOTB/text/zh/decision-makers.md): 致决策者
 - [text/zh/deployment.md](https://chinsookling.github.io/THOOTB/text/zh/deployment.md): Book 12 · 从概念到部署

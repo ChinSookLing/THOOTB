@@ -1,8 +1,4 @@
-Source: index.html#conversation Exchange 4 — The First Generation Must Enter Without Faith
-第四次交换 · 第一代人，不能靠信仰走进去
-
-COMPLETED
-QUESTIONS CARRIED FORWARD [en]
+Source: index.html#conversation Exchange 4 — The First Generation Must Enter Without Faith 第四次交换 · 第一代人，不能靠信仰走进去 COMPLETED QUESTIONS CARRIED FORWARD [en]
 
 ### Exchange 4 — The First Generation Must Enter Without Faith
 第四次交换 · 第一代人，不能靠信仰走进去

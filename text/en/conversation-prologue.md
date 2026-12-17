@@ -1,5 +1,4 @@
-Source: index.html#conversation Prologue — An Empty Chair Outside the Orchestra
-序章 · 交响乐团之外的一张空椅子 [en]
+Source: index.html#conversation Prologue — An Empty Chair Outside the Orchestra 序章 · 交响乐团之外的一张空椅子 [en]
 
 ### Prologue — An Empty Chair Outside the Orchestra
 序章 · 交响乐团之外的一张空椅子

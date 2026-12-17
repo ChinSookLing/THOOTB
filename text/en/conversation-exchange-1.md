@@ -1,5 +1,4 @@
-Source: index.html#conversation Exchange 1 — The Security Paradox
-COMPLETED [en]
+Source: index.html#conversation Exchange 1 — The Security Paradox COMPLETED [en]
 
 ### Exchange 1 — The Security Paradox
 COMPLETED

@@ -466,6 +466,7 @@ def split_markdown(md, stem):
 
 def section_markdown(node, source):
     body = tidy(render(node))
+    source = re.sub(r"\s+", " ", source).strip()
     return f"Source: {source}\n\n" + body
 
 

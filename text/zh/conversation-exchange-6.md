@@ -1,9 +1,4 @@
-Source: index.html#conversation Exchange 6 — A Civilisation May Begin at a Table
-第六次交换 · 文明可能从一张桌子开始
-
-COMPLETED
-DIALOGUE D-POOL RECOGNISED
-CHANGE ANCHOR RECORDED [zh]
+Source: index.html#conversation Exchange 6 — A Civilisation May Begin at a Table 第六次交换 · 文明可能从一张桌子开始 COMPLETED DIALOGUE D-POOL RECOGNISED CHANGE ANCHOR RECORDED [zh]
 
 ### Exchange 6 — A Civilisation May Begin at a Table
 第六次交换 · 文明可能从一张桌子开始

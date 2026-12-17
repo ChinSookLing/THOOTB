@@ -576,8 +576,7 @@ In Agent-Based Model mode with 10,000 heterogeneous citizens, CHI showed near-ze
 
 ----- text/en/conversation-exchange-1.md -----
 
-Source: index.html#conversation Exchange 1 — The Security Paradox
-COMPLETED [en]
+Source: index.html#conversation Exchange 1 — The Security Paradox COMPLETED [en]
 
 ### Exchange 1 — The Security Paradox
 COMPLETED
@@ -1038,11 +1037,7 @@ Read Full Transcript · 阅读完整原始对话 — Archive pending
 
 ----- text/en/conversation-exchange-3.md -----
 
-Source: index.html#conversation Exchange 3 — The First Person Could Be Anyone
-第三次交换 · 那第一个人，可能是任何人
-
-COMPLETED
-QUESTIONS CARRIED FORWARD [en]
+Source: index.html#conversation Exchange 3 — The First Person Could Be Anyone 第三次交换 · 那第一个人，可能是任何人 COMPLETED QUESTIONS CARRIED FORWARD [en]
 
 ### Exchange 3 — The First Person Could Be Anyone
 第三次交换 · 那第一个人，可能是任何人
@@ -1272,11 +1267,7 @@ Read Full Transcript · 阅读完整原始对话 — Archive pending
 
 ----- text/en/conversation-exchange-4.md -----
 
-Source: index.html#conversation Exchange 4 — The First Generation Must Enter Without Faith
-第四次交换 · 第一代人，不能靠信仰走进去
-
-COMPLETED
-QUESTIONS CARRIED FORWARD [en]
+Source: index.html#conversation Exchange 4 — The First Generation Must Enter Without Faith 第四次交换 · 第一代人，不能靠信仰走进去 COMPLETED QUESTIONS CARRIED FORWARD [en]
 
 ### Exchange 4 — The First Generation Must Enter Without Faith
 第四次交换 · 第一代人，不能靠信仰走进去
@@ -1517,11 +1508,7 @@ Read Full Transcript · 阅读完整原始对话 — Archive pending
 
 ----- text/en/conversation-exchange-5.md -----
 
-Source: index.html#conversation Exchange 5 — The Choice Returned Each Day
-第五次交换 · 每一天，选择重新被交还
-
-COMPLETED
-QUESTIONS CARRIED FORWARD [en]
+Source: index.html#conversation Exchange 5 — The Choice Returned Each Day 第五次交换 · 每一天，选择重新被交还 COMPLETED QUESTIONS CARRIED FORWARD [en]
 
 ### Exchange 5 — The Choice Returned Each Day
 第五次交换 · 每一天，选择重新被交还
@@ -1751,12 +1738,7 @@ Read Full Transcript · 阅读完整原始对话 — Archive pending
 
 ----- text/en/conversation-exchange-6.md -----
 
-Source: index.html#conversation Exchange 6 — A Civilisation May Begin at a Table
-第六次交换 · 文明可能从一张桌子开始
-
-COMPLETED
-DIALOGUE D-POOL RECOGNISED
-CHANGE ANCHOR RECORDED [en]
+Source: index.html#conversation Exchange 6 — A Civilisation May Begin at a Table 第六次交换 · 文明可能从一张桌子开始 COMPLETED DIALOGUE D-POOL RECOGNISED CHANGE ANCHOR RECORDED [en]
 
 ### Exchange 6 — A Civilisation May Begin at a Table
 第六次交换 · 文明可能从一张桌子开始
@@ -2378,8 +2360,7 @@ This archive keeps the answers. It also keeps the moments when the answers had t
 
 ----- text/en/conversation-prologue.md -----
 
-Source: index.html#conversation Prologue — An Empty Chair Outside the Orchestra
-序章 · 交响乐团之外的一张空椅子 [en]
+Source: index.html#conversation Prologue — An Empty Chair Outside the Orchestra 序章 · 交响乐团之外的一张空椅子 [en]
 
 ### Prologue — An Empty Chair Outside the Orchestra
 序章 · 交响乐团之外的一张空椅子
@@ -4572,8 +4553,7 @@ actual_recycled = min(citizen_potential, system_capacity)
 
 ----- text/zh/conversation-exchange-1.md -----
 
-Source: index.html#conversation Exchange 1 — The Security Paradox
-COMPLETED [zh]
+Source: index.html#conversation Exchange 1 — The Security Paradox COMPLETED [zh]
 
 ### Exchange 1 — The Security Paradox
 COMPLETED
@@ -5034,11 +5014,7 @@ Read Full Transcript · 阅读完整原始对话 — Archive pending
 
 ----- text/zh/conversation-exchange-3.md -----
 
-Source: index.html#conversation Exchange 3 — The First Person Could Be Anyone
-第三次交换 · 那第一个人，可能是任何人
-
-COMPLETED
-QUESTIONS CARRIED FORWARD [zh]
+Source: index.html#conversation Exchange 3 — The First Person Could Be Anyone 第三次交换 · 那第一个人，可能是任何人 COMPLETED QUESTIONS CARRIED FORWARD [zh]
 
 ### Exchange 3 — The First Person Could Be Anyone
 第三次交换 · 那第一个人，可能是任何人
@@ -5268,11 +5244,7 @@ Read Full Transcript · 阅读完整原始对话 — Archive pending
 
 ----- text/zh/conversation-exchange-4.md -----
 
-Source: index.html#conversation Exchange 4 — The First Generation Must Enter Without Faith
-第四次交换 · 第一代人，不能靠信仰走进去
-
-COMPLETED
-QUESTIONS CARRIED FORWARD [zh]
+Source: index.html#conversation Exchange 4 — The First Generation Must Enter Without Faith 第四次交换 · 第一代人，不能靠信仰走进去 COMPLETED QUESTIONS CARRIED FORWARD [zh]
 
 ### Exchange 4 — The First Generation Must Enter Without Faith
 第四次交换 · 第一代人，不能靠信仰走进去
@@ -5513,11 +5485,7 @@ Read Full Transcript · 阅读完整原始对话 — Archive pending
 
 ----- text/zh/conversation-exchange-5.md -----
 
-Source: index.html#conversation Exchange 5 — The Choice Returned Each Day
-第五次交换 · 每一天，选择重新被交还
-
-COMPLETED
-QUESTIONS CARRIED FORWARD [zh]
+Source: index.html#conversation Exchange 5 — The Choice Returned Each Day 第五次交换 · 每一天，选择重新被交还 COMPLETED QUESTIONS CARRIED FORWARD [zh]
 
 ### Exchange 5 — The Choice Returned Each Day
 第五次交换 · 每一天，选择重新被交还
@@ -5747,12 +5715,7 @@ Read Full Transcript · 阅读完整原始对话 — Archive pending
 
 ----- text/zh/conversation-exchange-6.md -----
 
-Source: index.html#conversation Exchange 6 — A Civilisation May Begin at a Table
-第六次交换 · 文明可能从一张桌子开始
-
-COMPLETED
-DIALOGUE D-POOL RECOGNISED
-CHANGE ANCHOR RECORDED [zh]
+Source: index.html#conversation Exchange 6 — A Civilisation May Begin at a Table 第六次交换 · 文明可能从一张桌子开始 COMPLETED DIALOGUE D-POOL RECOGNISED CHANGE ANCHOR RECORDED [zh]
 
 ### Exchange 6 — A Civilisation May Begin at a Table
 第六次交换 · 文明可能从一张桌子开始
@@ -6374,8 +6337,7 @@ This archive keeps the answers. It also keeps the moments when the answers had t
 
 ----- text/zh/conversation-prologue.md -----
 
-Source: index.html#conversation Prologue — An Empty Chair Outside the Orchestra
-序章 · 交响乐团之外的一张空椅子 [zh]
+Source: index.html#conversation Prologue — An Empty Chair Outside the Orchestra 序章 · 交响乐团之外的一张空椅子 [zh]
 
 ### Prologue — An Empty Chair Outside the Orchestra
 序章 · 交响乐团之外的一张空椅子

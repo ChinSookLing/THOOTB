@@ -1,8 +1,4 @@
-Source: index.html#conversation Exchange 3 — The First Person Could Be Anyone
-第三次交换 · 那第一个人，可能是任何人
-
-COMPLETED
-QUESTIONS CARRIED FORWARD [en]
+Source: index.html#conversation Exchange 3 — The First Person Could Be Anyone 第三次交换 · 那第一个人，可能是任何人 COMPLETED QUESTIONS CARRIED FORWARD [en]
 
 ### Exchange 3 — The First Person Could Be Anyone
 第三次交换 · 那第一个人，可能是任何人
